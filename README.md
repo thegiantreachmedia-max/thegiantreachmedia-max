@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Opeyemi Akinremi — Full-Stack Software Engineer">
+  <img src="./github-banner.png" width="100%" alt="Opeyemi Akinremi — Software Product Engineer">
 </p>
 <!--
   Developer showcase — Opeyemi Akinremi
@@ -10,9 +10,9 @@
 
 # Opeyemi Akinremi
 
-### Full-Stack Software Engineer | Founder, The Giant Reach
+### Software Product Engineer | Founder, The Giant Reach
 
-**I build software products and business systems that solve practical problems.**
+**I build software products and operational systems that help businesses work better.**
 
 <a href="https://www.thegiantreach.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
@@ -23,19 +23,21 @@
 
 ## About
 
-I'm a Nigeria-based software engineer and entrepreneur focused on building useful digital products, SaaS applications, and workflow systems.
+My professional journey began in digital marketing, helping businesses strengthen their online presence, attract potential customers, and improve conversions.
 
-I approach engineering from both a technical and business perspective: understand the problem, map the workflow, then build a solution that is clear, reliable, and maintainable.
+Working closely with service-based businesses exposed me to the operational challenges behind the customer experience: fragmented tools, manual processes, disconnected information, and inefficient workflows. That experience shaped my move into software product development.
 
-At **[The Giant Reach](https://www.thegiantreach.com)**, I work on client acquisition and workflow systems for immigration firms in Africa, alongside focused software products.
+Today, I approach software from both a business and technical perspective: understanding how an organisation works, identifying where its systems create friction, and building practical software to improve those operations.
+
+At **[The Giant Reach](https://www.thegiantreach.com)**, I focus on software for professional services firms where client acquisition, service delivery, and internal workflows are central to how the business operates.
 
 ## Featured Work
 
-### [VisaByte](https://visabyte.thegiantreach.com)
-A self-serve SaaS platform for study-abroad and visa consultancy firms. It helps teams manage student enquiries, applications, documents, tasks, and communication in one workspace.
-
 ### [The Giant Reach](https://www.thegiantreach.com)
-My software studio, building client acquisition and workflow systems for immigration firms in Africa.
+A software company focused on helping professional services firms improve how they acquire clients, deliver services, and manage business operations through purpose-built software. Custom software development is also available for specific business requirements.
+
+### [VisaByte](https://visabyte.thegiantreach.com)
+A SaaS platform for immigration and study-abroad consultancy firms. It brings student enquiries, applications, documents, tasks, and client communication into one workspace.
 
 ### [More projects](https://www.thegiantreach.com/portfolio)
 Explore selected product and application work, including project context and previews.
@@ -57,21 +59,21 @@ I choose tools based on the requirements of the product, with an emphasis on mai
 
 ## Engineering Principles
 
-- Solve the actual problem before choosing the technology.
-- Design workflows around the people who use them.
+- Understand the business problem before choosing the technology.
+- Design around real users, processes, and operational needs.
 - Keep interfaces focused and accessible.
 - Build secure, maintainable foundations.
 - Prefer useful functionality over unnecessary complexity.
 
 ## Currently Building
 
-- **[VisaByte](https://visabyte.thegiantreach.com)** — SaaS for study-abroad and visa consultancy firms.
+- **[VisaByte](https://visabyte.thegiantreach.com)** — SaaS for immigration and study-abroad consultancy firms.
 - **[Convertly](https://github.com/thegiantreachmedia-max/convertly-showcase)** — WhatsApp-based B2B sales automation.
 - **[TGR GA4 API](https://github.com/thegiantreachmedia-max/tgr-ga4-api)** — Server-side Google Analytics 4 reporting API.
 
 ## Let's Connect
 
-I'm interested in meaningful conversations about software engineering, SaaS, product development, and technology for business operations.
+I'm interested in meaningful conversations about software product engineering, SaaS, product development, and improving business operations through technology.
 
 <p>
   <a href="https://www.thegiantreach.com"><img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
@@ -79,11 +81,11 @@ I'm interested in meaningful conversations about software engineering, SaaS, pro
   <a href="https://www.linkedin.com/in/opeyemiakinremi/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
   <a href="https://x.com/realopeyemi_dev"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
   <a href="https://www.instagram.com/opeyemi.dev"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+  <a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4337" alt="Email" /></a>
 </p>
 
 ---
 
 <div align="center">
-  <sub>Building useful software. Solving real problems. Improving systems one problem at a time.</sub>
+  <sub>Understanding the work. Building the systems. Improving how businesses operate.</sub>
 </div>
