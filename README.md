@@ -1,21 +1,18 @@
 <p align="center">
-  <img src="./github-banner.png" width="100%" alt="Opeyemi Akinremi — Software Product Engineer">
+  <img src="./github-banner.png" width="100%" alt="Opeyemi Akinremi — Product Engineer">
 </p>
-<!--
-  Developer showcase — Opeyemi Akinremi
-  Keep project links and technology claims aligned with work that is publicly shareable.
--->
 
 <div align="center">
 
 # Opeyemi Akinremi
 
-### Software Product Engineer | Founder, The Giant Reach
+### Product Engineer | Building Operational Software for Professional Service Businesses
 
-**I build software products and operational systems that help businesses work better.**
+**Turning complex business operations into software that works.**
 
-<a href="https://www.thegiantreach.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://www.thegiantreach.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-0F2240?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/opeyemiakinremi/"><img src="https://img.shields.io/badge/LinkedIn-0F2240?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-0F2240?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -23,69 +20,57 @@
 
 ## About
 
-My professional journey began in digital marketing, helping businesses strengthen their online presence, attract potential customers, and improve conversions.
+My journey into software began in digital marketing. While helping businesses attract and convert customers through **The Giant Reach**, I saw how fragmented tools, manual processes, and disconnected workflows created problems beyond marketing.
 
-Working closely with service-based businesses exposed me to the operational challenges behind the customer experience: fragmented tools, manual processes, disconnected information, and inefficient workflows. That experience shaped my move into software product development.
+That experience led me into full-stack software development.
 
-Today, I approach software from both a business and technical perspective: understanding how an organisation works, identifying where its systems create friction, and building practical software to improve those operations.
+Today, I work across business operations and technology: understanding how a business works, identifying operational friction, and building software that helps teams manage clients, coordinate service delivery, and run their work more effectively.
 
-At **[The Giant Reach](https://www.thegiantreach.com)**, I focus on software for professional services firms where client acquisition, service delivery, and internal workflows are central to how the business operates.
+I am the **Founder of [The Giant Reach](https://www.thegiantreach.com)** and the **Creator of [VisaByte](https://visabyte.thegiantreach.com)**.
 
-## Featured Work
+## What I Build
 
-### [The Giant Reach](https://www.thegiantreach.com)
-A software company focused on helping professional services firms improve how they acquire clients, deliver services, and manage business operations through purpose-built software. Custom software development is also available for specific business requirements.
+- B2B software and SaaS products
+- CRM and client management systems
+- Client portals and service delivery platforms
+- Workflow automation and systems integration
+- Custom internal tools for business operations
+
+## Selected Work
 
 ### [VisaByte](https://visabyte.thegiantreach.com)
-A SaaS platform for immigration and study-abroad consultancy firms. It brings student enquiries, applications, documents, tasks, and client communication into one workspace.
+A workspace for immigration and study-abroad consultancies to manage student enquiries, applications, documents, tasks, and client communication.
 
-### [More projects](https://www.thegiantreach.com/portfolio)
-Explore selected product and application work, including project context and previews.
+### [The Giant Reach](https://www.thegiantreach.com)
+Software for professional services firms, focused on client relationships, service delivery, and business operations.
 
-## Technology & Tools
+### [Explore my portfolio](https://www.thegiantreach.com/portfolio)
+See selected products and software projects, with context on the problems they address and how they work.
+
+## Technology
 
 <p>
   <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-111827?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
   <img src="https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Node.js-111827?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
   <img src="https://img.shields.io/badge/Supabase-111827?style=for-the-badge&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
   <img src="https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Vercel-111827?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Render-111827?style=for-the-badge&logo=render&logoColor=46E3B7" alt="Render" />
   <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
 </p>
 
-I choose tools based on the requirements of the product, with an emphasis on maintainability, performance, and a good developer and user experience.
+I choose tools based on the problem and product requirements, with an emphasis on maintainability, security, performance, and a clear user experience.
 
-## Engineering Principles
+## Connect
 
-- Understand the business problem before choosing the technology.
-- Design around real users, processes, and operational needs.
-- Keep interfaces focused and accessible.
-- Build secure, maintainable foundations.
-- Prefer useful functionality over unnecessary complexity.
-
-## Currently Building
-
-- **[VisaByte](https://visabyte.thegiantreach.com)** — SaaS for immigration and study-abroad consultancy firms.
-- **[Convertly](https://github.com/thegiantreachmedia-max/convertly-showcase)** — WhatsApp-based B2B sales automation.
-- **[TGR GA4 API](https://github.com/thegiantreachmedia-max/tgr-ga4-api)** — Server-side Google Analytics 4 reporting API.
-
-## Let's Connect
-
-I'm interested in meaningful conversations about software product engineering, SaaS, product development, and improving business operations through technology.
-
-<p>
-  <a href="https://www.thegiantreach.com"><img src="https://img.shields.io/badge/Website-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
-  <a href="https://www.thegiantreach.com/portfolio"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/opeyemiakinremi/"><img src="https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://x.com/realopeyemi_dev"><img src="https://img.shields.io/badge/X-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://www.instagram.com/opeyemi.dev"><img src="https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="mailto:opeyemi@thegiantreach.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=EA4337" alt="Email" /></a>
-</p>
+- **Website:** [thegiantreach.com/portfolio](https://www.thegiantreach.com/portfolio)
+- **LinkedIn:** [linkedin.com/in/opeyemiakinremi](https://www.linkedin.com/in/opeyemiakinremi/)
+- **Instagram:** [@opeyemibuilds](https://www.instagram.com/opeyemibuilds)
+- **Email:** [opeyemi@thegiantreach.com](mailto:opeyemi@thegiantreach.com)
 
 ---
 
 <div align="center">
-  <sub>Understanding the work. Building the systems. Improving how businesses operate.</sub>
+  <sub>Business problems first. Practical software solutions next.</sub>
 </div>
